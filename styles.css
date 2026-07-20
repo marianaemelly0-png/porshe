@@ -1,0 +1,125 @@
+/* ====================================== */
+/* DASHBOARD CARDS */
+/* ====================================== */
+
+.dashboard-card{
+
+  background:#141414;
+  
+  border:1px solid #252525;
+  
+  border-radius:18px;
+  
+  padding:25px;
+  
+  transition:.3s;
+  
+  height:100%;
+  
+  }
+  
+  .dashboard-card:hover{
+  
+  border-color:#D5001C;
+  
+  transform:translateY(-5px);
+  
+  }
+  
+  .card-title{
+  
+  display:flex;
+  
+  justify-content:space-between;
+  
+  align-items:center;
+  
+  margin-bottom:25px;
+  
+  }
+  
+  .card-title h3{
+  
+  font-size:20px;
+  
+  font-weight:700;
+  
+  margin:0;
+  
+  }
+  
+  .card-title span{
+  
+  color:#888;
+  
+  font-size:13px;
+  
+  }
+  
+  .card-title i{
+  
+  font-size:28px;
+  
+  color:#D5001C;
+  
+  }
+  
+  canvas{
+  
+  width:100% !important;
+  
+  height:330px !important;
+  
+  }
+  
+  /* ====================================== */
+  /* INSIGHTS */
+  /* ====================================== */
+  
+  .insights{
+  
+  display:grid;
+  
+  grid-template-columns:repeat(2,1fr);
+  
+  gap:20px;
+  
+  }
+  
+  .insight-card{
+  
+  background:#1A1A1A;
+  
+  border:1px solid #2B2B2B;
+  
+  border-radius:15px;
+  
+  padding:22px;
+  
+  transition:.3s;
+  
+  }
+  
+  .insight-card:hover{
+  
+  border-color:#D5001C;
+  
+  }
+  
+  .insight-card h4{
+  
+  margin-bottom:12px;
+  
+  font-size:18px;
+  
+  }
+  
+  .insight-card p{
+  
+  margin:0;
+  
+  color:#BBBBBB;
+  
+  line-height:1.7;
+  
+  }
